@@ -1,0 +1,11 @@
+*.class
+*.db
+*.sqlite
+data.csv
+data.json
+bin/
+obj/
+__pycache__/
+plot.png
+**/c/*/app
+**/cpp/*/app

@@ -1,0 +1,12 @@
+# School Result (java)
+
+Manages school result data. Fields: student, subject, score.
+
+## Run
+
+```bash
+javac Main.java && java Main
+```
+
+## AI note
+AI tools were used to help write the code in this project.

@@ -1,0 +1,7 @@
+df <- read.csv("students.csv")
+print(summary(df))
+model <- lm(score ~ hours + attendance, data = df)
+print(summary(model))
+png("plot.png")
+plot(df$hours, df$score, xlab = "Study hours", ylab = "Score")
+invisible(dev.off())

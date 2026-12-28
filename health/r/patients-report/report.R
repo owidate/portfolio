@@ -1,0 +1,7 @@
+df <- read.csv("patients.csv")
+print(summary(df))
+model <- glm(high_risk ~ age + bmi + glucose, data = df, family = binomial)
+print(summary(model))
+png("plot.png")
+boxplot(glucose ~ high_risk, data = df)
+invisible(dev.off())
